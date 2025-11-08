@@ -331,8 +331,6 @@ public class Merger
                 sOnly.add(n);
             }
         }
-        Collections.sort(cIntfs); //Sort things, we're in obf territory but should stabilize things.
-        Collections.sort(sIntfs);
 
         if (this.annotation != null && !cOnly.isEmpty() || !sOnly.isEmpty())
         {
